@@ -1,0 +1,3 @@
+this wilol be a test as a text to learn git.
+
+commit 7 , i think...
