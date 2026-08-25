@@ -1,0 +1,1 @@
+# write stats calector for TXT
